@@ -3,6 +3,6 @@ import performanceImg from "public/performance.jpg";
 
 export default function PerformancePage() {
   return (
-    <Hero imgData={performanceImg} imgAlt="Performance" title="We Serve High Performance Applications" />
+    <Hero imgData={performanceImg} imgAlt="Performance" title="We Serve High Performance Applications!" />
   );
 }
